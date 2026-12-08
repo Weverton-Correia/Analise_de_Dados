@@ -14,7 +14,7 @@ Com base nos dados de vendas, o objetivo é identificar quais lojas estão com d
 ---
 
 ## 📁 Informações disponíveis:
-- Arquivo CSV com dados de vendas:
+- Planilha Excel (`Vendas.xlsx`) com dados de vendas:
   - Loja
   - Produto
   - Valor Final
